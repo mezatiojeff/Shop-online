@@ -1,0 +1,180 @@
+/* =========================================
+   Login page - background and layout
+   ========================================= */
+.login-page {
+    background: #0f0f1a;
+    min-height: 100vh;
+}
+
+.login-container {
+    min-height: calc(100vh - 64px - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================================
+   Geometric background shapes
+   ========================================= */
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.15;
+    filter: blur(2px);
+    pointer-events: none;
+}
+
+.s1 { width:300px; height:300px; background:linear-gradient(135deg,#1A1AFF,#7B2FFF); top:-80px; left:-80px; }
+.s2 { width:200px; height:200px; background:linear-gradient(135deg,#7B2FFF,#E040FB); bottom:-60px; right:-60px; }
+.s3 { width:120px; height:120px; background:#1A1AFF; top:40%; left:5%; border-radius:20px; transform:rotate(45deg); }
+.s4 { width:80px;  height:80px;  background:#7B2FFF; top:20%; right:8%; border-radius:16px; transform:rotate(30deg); }
+.s5 { width:160px; height:160px; background:linear-gradient(135deg,#00BFFF,#1A1AFF); bottom:10%; left:15%; border-radius:30px; transform:rotate(20deg); }
+.s6 { width:60px;  height:60px;  background:#E040FB; top:60%; right:12%; border-radius:50%; }
+.s7 { width:40px;  height:40px;  background:#1A1AFF; top:15%; left:30%; border-radius:8px; transform:rotate(15deg); }
+
+/* =========================================
+   Login card
+   ========================================= */
+.login-card {
+    background: rgba(255,255,255,0.97);
+    border-radius: 24px;
+    box-shadow: 0 8px 48px rgba(0,0,0,0.4);
+    width: 100%;
+    max-width: 420px;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+}
+
+/* Tabs */
+.login-tabs {
+    display: flex;
+    border-bottom: 2px solid #f0eeff;
+}
+
+.login-tab {
+    flex: 1;
+    padding: 16px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #aaa;
+    cursor: pointer;
+    background: none;
+    border: none;
+    transition: all 0.2s;
+}
+
+.login-tab.active {
+    color: #5A1AFF;
+    border-bottom: 2px solid #5A1AFF;
+    margin-bottom: -2px;
+    background: #faf8ff;
+}
+
+/* Form */
+.login-form {
+    padding: 28px 32px;
+}
+
+.login-form h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.login-form p {
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+/* Fields */
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.field input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #e4d9fc;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.field input:focus {
+    border-color: #5A1AFF;
+}
+
+/* Submit button */
+.btn-submit {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #1A1AFF, #7B2FFF);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: opacity 0.2s;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+}
+
+/* Footer link */
+.footer-link {
+    text-align: center;
+    font-size: 13px;
+    color: #999;
+    margin-top: 16px;
+}
+
+.footer-link a {
+    color: #5A1AFF;
+    font-weight: 600;
+}
+
+/* Alert messages */
+.alert {
+    margin: 0 32px 16px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.alert-error {
+    background: #fff0f0;
+    color: #e53935;
+    border: 1px solid #ffcdd2;
+}
+
+.alert-success {
+    background: #f0fff4;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
